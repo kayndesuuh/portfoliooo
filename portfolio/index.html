@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio | Christopher Añete</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a class="logo" href="index.html">My Simple Portfolio</a>
+    <nav>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#about">About</a>
+      <a href="pages/education.html">Education</a>
+    </nav>
+  </div>
+</header>
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <img class="photo" src="assets/images/profile.webp" alt="Photo of Christopher">
+    <h2>Christopher Añete</h2>
+    <p class="role">Student</p>
+
+    <h3>Contact</h3>
+    <ul>
+      <li>Dasmariñas, Cavite</li>
+      <li><a href="https://mail.google.com/mail/?view=cm&amp;to=christopheranete@gmail.com" target="_blank" rel="noopener">christopheranete@gmail.com</a></li>
+      <li><a href="tel:+639055261249">09055261249</a></li>
+      <li><a href="https://www.facebook.com/jo.yuriih" target="_blank" rel="noopener">Facebook</a></li>
+    </ul>
+
+    <h3>Skills</h3>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      <li>C#</li>
+    </ul>
+  </aside>
+
+  <!-- MAIN -->
+  <main>
+    <section class="hero">
+      <p id="greeting"></p>
+      <h1>Hi, I'm Christopher.</h1>
+      <p>Student from CVSU, Silang. Learning web development.</p>
+      <a class="btn" href="#projects">View my projects</a>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <a class="card card-link" href="pages/projects/register-form.html">
+          <img class="card-img" src="assets/images/projects/register-form-account-creation.png" alt="Register form">
+          <h3>Simple Register Form</h3>
+          <p>Register form and account creation</p>
+          <small>C#</small>
+        </a>
+
+        <a class="card card-link" href="pages/projects/grade-evaluator.html">
+          <img class="card-img" src="assets/images/projects/grade-evaluator.jpg" alt="Grade Evaluator">
+          <h3>Simple Grade Evaluator</h3>
+          <p>determines whether a student passed or failed.</p>
+          <small>C#</small>
+        </a>
+
+        <a class="card card-link" href="pages/projects/slamnote.html">
+          <img class="card-img" src="assets/images/projects/slamnote.png" alt="Slamnote">
+          <h3>Simple Slamnote</h3>
+          <p>my first activity on C#</p>
+          <small>C#</small>
+        </a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>I'm a student learning web development and building websites. I enjoy making simple pages like this one.</p>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <p class="footer-title">Portfolio for ITEC55</p>
+  <p>Cavite State University Silang Campus</p>
+  <p>© <span id="year"></span> Christopher Añete</p>
+</footer>
+
+</body>
+</html>
